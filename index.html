@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Licores Artesanales JHADEL</title>
+  <!-- Hojas de estilo y fuentes -->
+  <link rel="stylesheet" href="index.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Generador de códigos QR en el frontend -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+</head>
+<body>
+
+  <div class="microsite-container">
+    
+    <!-- Hero Section -->
+    <header class="hero-section">
+      <div class="logo-container">
+        <!-- Logo principal cargado del proyecto -->
+        <img src="logo.jpg" alt="Licores Artesanales JHADEL" class="logo-img">
+      </div>
+      <h1 class="brand-title"><span class="gold-text">JHADEL</span></h1>
+      <p class="brand-subtitle">Licores Artesanales</p>
+      <p class="tagline">"Tradición que se siente, calidad que se distingue"</p>
+    </header>
+
+    <div class="divider"><span class="divider-dot"></span></div>
+
+    <!-- Historia / Presentación -->
+    <section class="story-card">
+      <h2 class="section-title gold-text">Nuestra Esencia</h2>
+      <p class="story-text">
+        En <strong>JHADEL</strong> elaboramos licores con una destilación artesanal meticulosa y materias primas seleccionadas, conservando sus aromas naturales y sabores inconfundibles. Un proyecto exclusivo del <strong>Grupo 4 de la Universidad César Vallejo</strong> pensado para elevar tus momentos especiales.
+      </p>
+    </section>
+
+    <div class="divider"><span class="divider-dot"></span></div>
+
+    <!-- Sección de Productos (Nuevas Variedades) -->
+    <section class="products-section">
+      <h2 class="section-title gold-text">Nuestras Variedades</h2>
+      <div class="products-grid">
+        
+        <!-- Tarjeta Macerado de Fresa -->
+        <div class="product-card" id="card-fresa">
+          <div class="product-img-wrapper">
+            <img src="fresa-logo.jpg" alt="Macerado de Fresa JHADEL" class="product-img">
+          </div>
+          <h3 class="product-title">Macerado de Fresa</h3>
+          <p class="product-meta">750ml | 24% Alc. | Chincha - Perú</p>
+          <p class="product-description">Elaborado con fresas frescas seleccionadas y pisco artesanal, conservando su aroma frutal característico y un sabor intenso.</p>
+          <div class="product-actions">
+            <button class="product-btn btn-buy-now" data-product="Macerado de Fresa">Comprar</button>
+            <button class="product-btn btn-secondary btn-view-poster" data-poster="fresa-poster.jpg">Ver Afiche</button>
+          </div>
+        </div>
+
+        <!-- Tarjeta Anisado de Anís -->
+        <div class="product-card" id="card-anis">
+          <div class="product-img-wrapper">
+            <img src="anis-logo.jpg" alt="Anisado de Anís JHADEL" class="product-img">
+          </div>
+          <h3 class="product-title">Anisado de Anís</h3>
+          <p class="product-meta">700ml | 35% Alc. | Tradición</p>
+          <p class="product-description">Elaborado con anís estrella seleccionado y un proceso de destilación artesanal que conserva su aroma dulce y sabor inconfundible.</p>
+          <div class="product-actions">
+            <button class="product-btn btn-buy-now" data-product="Anisado de Anís">Comprar</button>
+            <button class="product-btn btn-secondary btn-view-poster" data-poster="anis-poster.jpg">Ver Afiche</button>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <div class="divider"><span class="divider-dot"></span></div>
+
+    <!-- Notas de Cata Dinámicas -->
+    <section class="notes-section">
+      <h2 class="section-title gold-text">Notas de Cata</h2>
+      
+      <!-- Selector de producto para notas de cata -->
+      <div class="tabs-container">
+        <button class="tab-btn active" data-tab="fresa">Macerado de Fresa</button>
+        <button class="tab-btn" data-tab="anis">Anisado de Anís</button>
+      </div>
+
+      <!-- Notas Fresa -->
+      <div class="notes-grid" id="notes-fresa">
+        <div class="note-item">
+          <span class="note-icon"><i class="fa-solid fa-wind"></i></span>
+          <h3 class="note-title">Aroma</h3>
+          <p class="note-desc">Notas intensas a fresas silvestres y la calidez del pisco macerado.</p>
+        </div>
+        <div class="note-item">
+          <span class="note-icon"><i class="fa-solid fa-droplet"></i></span>
+          <h3 class="note-title">Cuerpo</h3>
+          <p class="note-desc">Textura sedosa, de permanencia dulce y agradable densidad.</p>
+        </div>
+        <div class="note-item">
+          <span class="note-icon"><i class="fa-solid fa-glass-water"></i></span>
+          <h3 class="note-title">Sabor</h3>
+          <p class="note-desc">Fusión frutal balanceada con la fuerza del destilado chinchano.</p>
+        </div>
+      </div>
+
+      <!-- Notas Anís -->
+      <div class="notes-grid" id="notes-anis" style="display: none;">
+        <div class="note-item">
+          <span class="note-icon"><i class="fa-solid fa-wind"></i></span>
+          <h3 class="note-title">Aroma</h3>
+          <p class="note-desc">Aroma herbal penetrante y dulce propio del anís estrella.</p>
+        </div>
+        <div class="note-item">
+          <span class="note-icon"><i class="fa-solid fa-droplet"></i></span>
+          <h3 class="note-title">Cuerpo</h3>
+          <p class="note-desc">Sensación espirituosa, de textura cristalina y gran limpidez.</p>
+        </div>
+        <div class="note-item">
+          <span class="note-icon"><i class="fa-solid fa-glass-water"></i></span>
+          <h3 class="note-title">Sabor</h3>
+          <p class="note-desc">Dulzor natural especiado con un final persistente y refrescante.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Video de YouTube Short (Formato Vertical) -->
+    <section class="video-section">
+      <h2 class="section-title">Descubre el Proceso</h2>
+      <div class="video-container portrait-video">
+        <iframe 
+          id="promo-video"
+          src="https://www.youtube.com/embed/FYPuRLjzQZY" 
+          title="Licores JHADEL Proceso" 
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+          allowfullscreen>
+        </iframe>
+      </div>
+      <!-- Botón de respaldo/enlace directo -->
+      <div style="text-align: center; margin-top: 15px;">
+        <a href="https://youtube.com/shorts/FYPuRLjzQZY" target="_blank" class="quick-btn" style="text-decoration: none; display: inline-flex; align-items: center; gap: 6px; padding: 8px 16px;">
+          <i class="fa-brands fa-youtube" style="color: #ff0000; font-size: 1rem;"></i> Ver en YouTube Shorts
+        </a>
+      </div>
+    </section>
+
+    <div class="divider"><span class="divider-dot"></span></div>
+
+    <!-- Compromiso de Calidad e Inocuidad -->
+    <section class="story-card">
+      <h2 class="section-title gold-text"><i class="fa-solid fa-shield-halved"></i> Calidad & Inocuidad</h2>
+      <p class="story-text" style="text-align: justify; font-size: 0.85rem;">
+        En <strong>JHADEL</strong>, la excelencia de nuestros licores va de la mano con la seguridad. Todo el proceso de elaboración, desde la rigurosa selección de frutas frescas hasta la destilación en alambique, se realiza cumpliendo estrictamente con las <strong>Buenas Prácticas de Manufactura (BPM)</strong>. Garantizamos la <strong>inocuidad alimentaria</strong> mediante controles de higiene exhaustivos, desinfección profunda y el cumplimiento de normas de calidad que aseguran un licor artesanal puro, confiable y con un estándar de sabor insuperable.
+      </p>
+    </section>
+
+    <div class="divider"><span class="divider-dot"></span></div>
+
+    <!-- Bot de Ventas Simulado -->
+    <section class="bot-section" id="ventas-bot">
+      <h2 class="section-title">Haz tu Pedido</h2>
+      
+      <div class="chat-card">
+        <div class="chat-header">
+          <div class="agent-info">
+            <div class="agent-avatar">
+              <i class="fa-solid fa-robot"></i>
+            </div>
+            <div class="agent-name-status">
+              <span class="agent-name">Asistente JHADEL</span>
+              <span class="agent-status"><span class="status-dot"></span>En línea</span>
+            </div>
+          </div>
+          <span class="order-count">Pedido Express</span>
+        </div>
+
+        <div class="chat-messages" id="chat-box">
+          <!-- Mensajes dinámicos -->
+        </div>
+
+        <div class="quick-options" id="quick-options-container" style="display: none;">
+          <!-- Opciones rápidas -->
+        </div>
+
+        <div class="chat-input-area">
+          <input 
+            type="text" 
+            id="chat-user-input" 
+            class="chat-input" 
+            placeholder="Escribe tu mensaje aquí..." 
+            autocomplete="off"
+          >
+          <button id="chat-send-btn" class="chat-send-btn">
+            <i class="fa-solid fa-paper-plane"></i>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <p>&copy; 2026 Licores JHADEL. Todos los derechos reservados.</p>
+      <p>Universidad César Vallejo - Grupo 4</p>
+      <p style="font-size: 0.65rem; margin-top: 10px; color: var(--primary-gold); letter-spacing: 0.1em; text-transform: uppercase;">
+        TOMAR BEBIDAS ALCOHÓLICAS EN EXCESO ES DAÑINO
+      </p>
+    </footer>
+
+    <!-- Acciones Inferiores -->
+    <div class="bottom-actions">
+      <a href="#ventas-bot" class="action-btn btn-primary" id="btn-order-shortcut">
+        <i class="fa-solid fa-cart-shopping"></i> Comprar Ahora
+      </a>
+      <button class="action-btn btn-secondary" id="btn-share-qr">
+        <i class="fa-solid fa-qrcode"></i> Compartir QR
+      </button>
+    </div>
+
+  </div>
+
+  <!-- Modal de Compartir QR -->
+  <div class="modal-overlay" id="qr-modal">
+    <div class="modal-content">
+      <button class="close-modal" id="btn-close-modal"><i class="fa-solid fa-xmark"></i></button>
+      <h3 class="gold-text" style="font-size: 1.3rem; margin-bottom: 10px;">Compartir JHADEL</h3>
+      <p style="font-size: 0.85rem; color: var(--text-muted);">Escanea este código con otro celular para abrir el micrositio al instante.</p>
+      
+      <div class="qr-placeholder" id="qr-code-canvas"></div>
+      
+      <p class="qr-info-text">El elixir artesanal a un escaneo de distancia.</p>
+      
+      <button class="action-btn btn-primary" id="btn-download-qr" style="width: 100%; margin-top: 10px;">
+        <i class="fa-solid fa-download"></i> Descargar Imagen QR
+      </button>
+    </div>
+  </div>
+
+  <!-- Modal para ver Afiches de productos -->
+  <div class="modal-overlay" id="poster-modal">
+    <div class="modal-content" style="max-width: 420px; padding: 15px; background: #161616;">
+      <button class="close-modal" id="btn-close-poster-modal"><i class="fa-solid fa-xmark"></i></button>
+      <h3 class="gold-text" style="font-size: 1.1rem; margin-bottom: 15px; text-align: center; font-family: var(--font-serif);">Afiche Oficial</h3>
+      <div style="border-radius: 8px; overflow: hidden; border: 1px solid var(--border-gold); box-shadow: 0 10px 30px rgba(0,0,0,0.5);">
+        <img id="poster-image-modal" src="" alt="Afiche del Producto" style="width: 100%; height: auto; display: block;">
+      </div>
+    </div>
+  </div>
+
+  <!-- Lógica Javascript -->
+  <script src="app.js"></script>
+</body>
+</html>
